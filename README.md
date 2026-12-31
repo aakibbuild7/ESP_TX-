@@ -6,7 +6,8 @@ ESP32 Based Wireless RC Controller. nRF &amp; ESP-now
 
 
 
-Project: ESP32 RC Transmitter Version: v7.4 Display: OLED 128×64 Wireless modes: NRF24L01 / ESP-NOW Receiver compatibility: Arduino Nano RX compatible packet format
+Project: ESP32 RC Transmitte
+NRF24L01 / ESP-NOW Receiver compatibility: Arduino Nano RX compatible packet format
 
 ### Main features
 
@@ -14,23 +15,22 @@ Project: ESP32 RC Transmitter Version: v7.4 Display: OLED 128×64 Wireless modes
 
 * Encoder-based menu navigation
 
-* Dual joystick control
+* 7-channel
 
-* 7-channel control support
+* AUX switches (coustom)
 
-* AUX switches
-
-* Battery monitoring
+* Battery monitoring v&%
 
 * Model memory
 
-* Stick calibration
+* ato Stick calibration
 
-* Servo configuration
+* Servo configuration, angle,min/max,trim
 
-* Channel monitoring
+* Channel monitoring bar
 
 * System and device settings
+
 
 ### Required libraries
 
@@ -42,16 +42,16 @@ Project: ESP32 RC Transmitter Version: v7.4 Display: OLED 128×64 Wireless modes
 
 ### Hardware pin mapping
 
-| Component           | ESP32 GPIO |
-| ------------------- | ---------- |
-| Left Stick Y (CH1)  | 36         |
-| Left Stick X (CH2)  | 39         |
-| Right Stick Y (CH3) | 34         |
-| Right Stick X (CH4) | 35         |
-| Battery             | 32         |
-| Potentiometer (CH7) | 33         |
-| NRF CE              | 4          |
-| NRF CSN             | 5          |
+Component           | ESP32 GPIO |l
+------------------- | ---------- 
+Left Stick Y (CH1)  | 36        
+Left Stick X (CH2)  | 39        
+Right Stick Y (CH3) | 34        
+Right Stick X (CH4) | 35        
+Battery             | 32        
+ Potentiometer (CH7) | 33        
+ NRF CE              | 4          
+NRF CSN             | 5          
 GND GND
 VCC |3.3V
 CE |4
