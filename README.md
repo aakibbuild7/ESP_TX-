@@ -42,28 +42,28 @@ NRF24L01 / ESP-NOW Receiver compatibility: Arduino Nano RX compatible packet for
 
 ### Hardware pin mapping
 
-Component           | ESP32 GPIO |l
+|Component          | ESP32 GPIO |
 ------------------- | ---------- 
 Left Stick Y (CH1)  | 36        
 Left Stick X (CH2)  | 39        
 Right Stick Y (CH3) | 34        
 Right Stick X (CH4) | 35        
 Battery             | 32        
- Potentiometer (CH7) | 33        
- NRF CE              | 4          
+Potentiometer (CH7)| 33        
+NRF CE             | 4          
 NRF CSN             | 5          
 GND GND
-VCC |3.3V
-CE |4
-CSN (CS)|  5
-SCK  |18
-MOSI | 23
-MISO | 19
-| OLED SDA            | 21         |
-| OLED SCL            | 22         |
-| Encoder A/B/SW      | 25/26/27   |
-| AUX1 / AUX2         | 13/14      |
-| Buzzer              | 17         |
+VCC                 | 3.3V
+CE                  | 4
+CSN (CS)            | 5
+SCK                 | 18
+MOSI                | 23
+MISO                | 19
+OLED SDA            | 21         
+OLED SCL            | 22         
+Encoder A/B/SW      | 25/26/27   
+AUX1 / AUX2         | 13/14      
+Buzzer              | 17         
 
 ### Control packet
 
