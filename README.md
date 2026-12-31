@@ -54,11 +54,11 @@ Project: ESP32 RC Transmitter Version: v7.4 Display: OLED 128×64 Wireless modes
 | NRF CSN             | 5          |
 GND GND
 VCC |3.3V
-CE 4
-CSN (CS)  5
-SCK  18
-MOSI  23
-MISO 19
+CE |4
+CSN (CS)|  5
+SCK  |18
+MOSI | 23
+MISO | 19
 | OLED SDA            | 21         |
 | OLED SCL            | 22         |
 | Encoder A/B/SW      | 25/26/27   |
