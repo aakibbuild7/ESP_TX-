@@ -66,5 +66,4 @@ Project: ESP32 RC Transmitter Version: v7.4 Display: OLED 128×64 Wireless modes
 | CH5–CH6 | 0 or 1            |
 | CH7     | 0–255             |
 
-Note: यह अभी शुरुआती project description है। वास्तविक code, wiring और compatibility की testing के बाद ही उन्हें verified घोषित करेंगे।
 
