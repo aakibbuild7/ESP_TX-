@@ -4,7 +4,9 @@ ESP32 Based Wireless RC Controller. nRF &amp; ESP-now
 
 ### ESP32 DUAL-MODE TRANSMITTER v7.4
 
+## Project Preview
 
+![ESP32 RC Transmitter](images/esp32-tx.jpg)
 
 Project: ESP32 RC Transmitte
 NRF24L01 / ESP-NOW Receiver compatibility: Arduino Nano RX compatible packet format
@@ -52,7 +54,7 @@ Battery             | 32
 Potentiometer (CH7)| 33        
 NRF CE             | 4          
 NRF CSN             | 5          
-GND GND
+GND                 | GND
 VCC                 | 3.3V
 CE                  | 4
 CSN (CS)            | 5
